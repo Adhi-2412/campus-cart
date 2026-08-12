@@ -61,7 +61,7 @@ Users ----< Stores ----< Products
   |                        |
   |                        v
   +----< Cart Items    Order Items >---- Orders
-
+'''
 ---
 
 ## Future Scope
