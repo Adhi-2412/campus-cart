@@ -1,20 +1,6 @@
 # CampusCart - Online Shopping Portal
 
-**Final Year Project | B.Tech Computer Science**
-
 A simple multi-vendor e-commerce web application where customers can browse products, add items to cart, and place orders. Vendors can register their shop and manage products. Admin can approve stores and manage the platform.
-
-> Similar concept to GoCart but built as a traditional 3-tier application (Frontend + Backend + Database).
-
----
-
-## Team Members
-
-| Name | Roll No | Role |
-|------|---------|------|
-| Adhithiyan | 21CS001 | Backend & Database |
-| Member 2 | 21CS002 | Frontend |
-| Member 3 | 21CS003 | Testing & Documentation |
 
 ---
 
@@ -38,78 +24,6 @@ A simple multi-vendor e-commerce web application where customers can browse prod
 - Vendor: Register store, add/edit products
 - Admin: View all orders, manage products
 - Order history for customers
-
----
-
-## Project Structure
-
-```
-campus-cart/
-├── frontend/       # React application (Port 5173)
-├── backend/        # Express REST API (Port 5000)
-└── database/       # MySQL schema and sample data
-```
-
----
-
-## Setup Instructions
-
-### Prerequisites
-
-- Node.js (v18 or above)
-- MySQL (XAMPP / WAMP / standalone MySQL server)
-
-### 1. Database Setup
-
-1. Start MySQL server
-2. Open phpMyAdmin or MySQL CLI
-3. Run the SQL files in order:
-
-```sql
--- Create database and tables
-source database/schema.sql
-
--- Insert sample data
-source database/seed.sql
-```
-
-Or copy-paste contents of `database/schema.sql` and `database/seed.sql` into phpMyAdmin SQL tab.
-
-### 2. Backend Setup
-
-```bash
-cd backend
-npm install
-```
-
-Create `.env` file (copy from `.env.example`):
-
-```
-PORT=5000
-DB_HOST=localhost
-DB_USER=root
-DB_PASSWORD=
-DB_NAME=campus_cart
-JWT_SECRET=mysecretkey123
-```
-
-Start the server:
-
-```bash
-npm start
-```
-
-Backend runs at: http://localhost:5000
-
-### 3. Frontend Setup
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-Frontend runs at: http://localhost:5173
 
 ---
 
@@ -147,13 +61,6 @@ Users ----< Stores ----< Products
   |                        |
   |                        v
   +----< Cart Items    Order Items >---- Orders
-```
-
----
-
-## Screenshots
-
-_Add screenshots here after running the project_
 
 ---
 
@@ -166,13 +73,3 @@ _Add screenshots here after running the project_
 
 ---
 
-## References
-
-- GoCart (reference project)
-- Express.js Documentation
-- React Documentation
-
----
-
-**Submitted to:** Department of Computer Science  
-**Academic Year:** 2025-2026
